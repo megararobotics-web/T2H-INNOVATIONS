@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Main Container */
+.Certifcate_Container {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  padding: 72px 20px;
+  background: #0d1324;
+}
+
+/* Container for each certificate */
+.Certificate_merge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(1080px, 92%);
+  margin: 0 auto;
+  text-align: justify;
+  gap: 24px;
+  padding: 28px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.72);
+}
+
+/* Image styling */
+.Certificate_Img {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+.certImg {
+  width: min(820px, 100%);
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 18px 44px rgba(2, 6, 23, 0.34);
+  transition: none;
+}
+
+.certImg:hover {
+  transform: none;
+  box-shadow: 0 18px 44px rgba(2, 6, 23, 0.34);
+}
+
+/* Text styling */
+.Certificate_Content {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+  max-width: 920px;
+}
+
+.Certificate_Content p {
+  margin: 0;
+}
+
+/* Tablet screens */
+@media (max-width: 768px) {
+  .Certifcate_Container {
+    padding: 30px 20px;
+    gap: 30px;
+  }
+
+  .Certificate_merge {
+    width: 90%;
+    gap: 15px;
+  }
+
+  .certImg {
+    width: 90%;
+  }
+
+  .Certificate_Content {
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+}
+
+/* Mobile / Android screens */
+@media (max-width: 480px) {
+  .Certifcate_Container {
+    padding: 20px 10px;
+    gap: 20px;
+  }
+
+  .Certificate_merge {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .certImg {
+    width: 100%;
+  }
+
+  .Certificate_Content {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+}

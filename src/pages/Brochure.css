@@ -1,0 +1,33 @@
+.brochure-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* full screen */
+  background-color: #000; /* dark robotic background */
+}
+
+.brochure-image {
+  max-width: 90%;
+  max-height: 90%;
+  animation: roboticEntry 1.2s ease-out forwards;
+  opacity: 0;
+  border: 3px ;
+ 
+}
+
+@keyframes roboticEntry {
+  0% {
+    transform: scale(0.5) rotateX(60deg);
+ 
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05) rotateX(0deg);
+   
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotateX(0deg);
+    opacity: 1;
+  }
+}

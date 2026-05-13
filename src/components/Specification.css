@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.Spec {
+  padding: 72px 8%;
+  background: #0d1324;
+}
+
+.spec-container {
+  display: flex;
+  align-items: center;
+  gap: clamp(36px, 8vw, 120px);
+  justify-content: center;
+  color: #f8fafc;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 32px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.image-container {
+  opacity: 1;
+  transition: none;
+}
+
+.image-container.animate {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.image-container img {
+  max-width: 320px;
+  border-radius: 14px;
+  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.3));
+}
+
+.text-container {
+  max-width: 800px;
+}
+
+
+
+.text-container ul li {
+  font-family: Arial, sans-serif;
+  font-size: clamp(1rem, 1.5vw, 1.28rem);
+  font-weight: 400;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+.text-container h2 {
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  font-weight: bold;
+  color: #67e8f9;
+  margin-bottom: 18px;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-right: 10px;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #2563eb, #0891b2);
+  border: 1px solid rgba(96, 165, 250, 0.5);
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(2, 6, 23, 0.3);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+.Button{
+    padding: 5px;
+    gap: 35px;
+    display: flex;
+}
+
+
+/* --- Mobile Small (max-width: 480px) --- */
+@media (max-width: 480px) {
+  .Spec {
+    padding: 20px 10px;
+  }
+
+  .spec-container {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .image-container img {
+    max-width: 180px;
+  }
+
+  .text-container h2 {
+    font-size: 20px;
+  }
+
+  .text-container ul li {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 6px 14px;
+  }
+
+  .Button {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+}
+
+/* --- Mobile Medium (481px to 720px) --- */
+@media (min-width: 481px) and (max-width: 720px) {
+  .Spec {
+    padding: 30px 15px;
+  }
+
+  .spec-container {
+    flex-direction: column;
+    gap: 35px;
+    text-align: center;
+  }
+
+  .image-container img {
+    max-width: 220px;
+  }
+
+  .text-container h2 {
+    font-size: 22px;
+  }
+
+  .text-container ul li {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+
+  .Button {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+}
+
+/* --- Tablets (721px to 1024px) --- */
+@media (min-width: 721px) and (max-width: 1024px) {
+  .Spec {
+    padding: 40px 20px;
+  }
+
+  .spec-container {
+    flex-direction: column;
+    gap: 50px;
+    text-align: center;
+  }
+
+  .image-container img {
+    max-width: 260px;
+  }
+
+  .text-container {
+    max-width: 90%;
+  }
+
+  .text-container h2 {
+    font-size: 26px;
+  }
+
+  .text-container ul li {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  .btn {
+    font-size: 18px;
+    padding: 10px 18px;
+  }
+
+  .Button {
+    justify-content: center;
+    gap: 20px;
+  }
+}
